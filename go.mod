@@ -1,35 +1,35 @@
 module github.com/google/mtail
 
-go 1.13
+go 1.24.0
 
 require (
 	contrib.go.opencensus.io/exporter/jaeger v0.2.0
-	github.com/boltdb/bolt v1.3.1 // indirect
-	github.com/briandowns/spinner v1.10.0 // indirect
-	github.com/dvyukov/go-fuzz v0.0.0-20200826052050-32ce4e791247 // indirect
-	github.com/elazarl/go-bindata-assetfs v1.0.1 // indirect
-	github.com/flazz/togo v0.0.0-20170320145504-babdbf21cff0 // indirect
 	github.com/fsnotify/fsnotify v1.4.9
-	github.com/golang/glog v0.0.0-20160126235308-23def4e6c14b
-	github.com/golang/groupcache v0.0.0-20200121045136-8c9f03a8e57e
-	github.com/golang/protobuf v1.4.0 // indirect
-	github.com/google/go-cmp v0.4.0
-	github.com/google/go-github v17.0.0+incompatible // indirect
-	github.com/google/go-querystring v1.0.0 // indirect
-	github.com/markbates/ghi v0.0.0-20170223213024-3c3bf557328a // indirect
-	github.com/markbates/going v1.0.3 // indirect
-	github.com/mdempsky/go114-fuzz-build v0.0.0-20200813011514-561a369ae6e1 // indirect
+	github.com/golang/glog v1.2.5
+	github.com/golang/groupcache v0.0.0-20241129210726-2c02b8208cf8
+	github.com/google/go-cmp v0.7.0
 	github.com/pkg/errors v0.9.1
-	github.com/prometheus/client_golang v1.5.1
-	github.com/prometheus/common v0.9.1
-	github.com/prometheus/procfs v0.0.11 // indirect
-	github.com/spf13/cobra v1.0.0 // indirect
-	github.com/stephens2424/writerset v1.0.2 // indirect
+	github.com/prometheus/client_golang v1.21.1
+	github.com/prometheus/common v0.63.0
+	go.opencensus.io v0.24.0
+	golang.org/x/sys v0.39.0
+)
+
+require (
+	github.com/beorn7/perks v1.0.1 // indirect
+	github.com/cespare/xxhash/v2 v2.3.0 // indirect
+	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
+	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/kylelemons/godebug v1.1.0 // indirect
+	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
+	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
+	github.com/prometheus/client_model v0.6.2 // indirect
+	github.com/prometheus/procfs v0.16.0 // indirect
+	github.com/stretchr/testify v1.11.1 // indirect
 	github.com/uber/jaeger-client-go v2.22.1+incompatible // indirect
-	go.opencensus.io v0.22.3
-	golang.org/x/sys v0.0.0-20200420163511-1957bb5e6d1f
-	golang.org/x/tools v0.0.0-20200904185747-39188db58858 // indirect
-	google.golang.org/api v0.21.0 // indirect
-	google.golang.org/genproto v0.0.0-20200420144010-e5e8543f8aeb // indirect
-	google.golang.org/grpc v1.28.1 // indirect
+	golang.org/x/sync v0.19.0 // indirect
+	google.golang.org/api v0.228.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20251202230838-ff82c1b0f217 // indirect
+	google.golang.org/grpc v1.79.3 // indirect
+	google.golang.org/protobuf v1.36.10 // indirect
 )
